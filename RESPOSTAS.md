@@ -48,6 +48,20 @@ Sim, em commits antigos. A chave ainda pode ser encontrada em versões do projet
 
 **Qual pedaco veio de quem, e qual titulo voces decidiram manter:**
 
+Pessoa A (Beatriz):
+```
+<<<<<<
+<h1>Título da branch painel-a</h1>
+```
+
+Pessoa B (João):
+```
+>>>>>>
+<h1>Título Sensacional Painel-B</h1>
+```
+
+Decidimos manter o título da B
+
 ---
 
 ## Casa - Incidente na linha 3
