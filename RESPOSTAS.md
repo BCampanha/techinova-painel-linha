@@ -34,6 +34,8 @@ Untracked files:
 **Depois do push, alguem que clonar o repositorio ainda consegue ler a chave?
 Responda em duas linhas, explicando o motivo:**
 
+Sim, em commits antigos. A chave ainda pode ser encontrada em versões do projeto que sejam anteriores a esse commit que excluiu o arquivo e o adicionou no .gitignore.
+
 ---
 
 ## M4 - Colisao
