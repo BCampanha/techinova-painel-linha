@@ -42,9 +42,9 @@ Sim, em commits antigos. A chave ainda pode ser encontrada em versões do projet
 
 **O que significavam os marcadores que apareceram dentro do arquivo:**
 
-- `<<<<<<<` :
-- `=======` :
-- `>>>>>>>` :
+- `<<<<<<<` : Versão atual (da main), ou Current Change
+- `=======` : Separador entre as versões
+- `>>>>>>>` : Versão de entrada (da branch painel-b), ou Incoming Change
 
 **Qual pedaco veio de quem, e qual titulo voces decidiram manter:**
 
