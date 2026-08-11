@@ -1,7 +1,9 @@
 # Respostas do LAB 01
 
 Nome: Beatriz Campanha Silva
+
 Matricula: -
+
 Dupla (M2 em diante): João Facin Demutti
 
 ---
@@ -27,9 +29,14 @@ depois: return leitura * 9 / 5 + 32;
 
 **O que voce esperava ver no `git status` e o que apareceu:**
 
+Esperava ver a inclusão do arquivo .gitignore
+
+Apareceu:
+```
 Untracked files:
   (use "git add <file>..." to include in what will be committed)
         .gitignore
+```
 
 **Depois do push, alguem que clonar o repositorio ainda consegue ler a chave?
 Responda em duas linhas, explicando o motivo:**
